@@ -1,0 +1,6 @@
+{
+  "name": "PhotoMagic",
+  "description": "Edit photos on your device with live brightness, contrast, saturation, quick filters, rotate, flip, and PNG export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
